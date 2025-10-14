@@ -76,7 +76,7 @@ print(teman)
 
 Pembatas.contoh(9)
 students = {'Amanda', 'Robert', 'Alice', 'John', 'Robert'}
-print(students)
+print(students[0])
 
 Pembatas.contoh(10)
 car_stats = {"Audi", "Q5", 2008, 3.0}

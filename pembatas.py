@@ -4,6 +4,3 @@ class Pembatas:
     
     def contoh(urutan):
         print(f'\n====== Contoh ke {urutan} ======')
-        
-    def pembatas():
-        print('\n========================')
